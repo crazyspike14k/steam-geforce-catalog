@@ -95,6 +95,10 @@
     "available": true,
     "title": "Firestone  Idle Clicker Online RPG"
   },
+  "1013450": {
+    "available": true,
+    "title": "Triton Survival"
+  },
   "1013910": {
     "available": true,
     "title": "Aron's Adventure"
@@ -106,10 +110,6 @@
   "1014240": {
     "available": true,
     "title": "Starship Saboteur Prototype"
-  },
-  "10150": {
-    "available": true,
-    "title": "Prototype™"
   },
   "1016360": {
     "available": true,
@@ -195,6 +195,10 @@
     "available": true,
     "title": "Port Royale 4"
   },
+  "1025390": {
+    "available": true,
+    "title": "My Arctic Farm"
+  },
   "1025440": {
     "available": true,
     "title": "Fantasy General II"
@@ -251,10 +255,6 @@
     "available": true,
     "title": "Farming Life"
   },
-  "1031320": {
-    "available": true,
-    "title": "Malevolence"
-  },
   "1032590": {
     "available": true,
     "title": "Heaven Dust"
@@ -270,6 +270,10 @@
   "1035050": {
     "available": true,
     "title": "AltFrequencies"
+  },
+  "1035310": {
+    "available": true,
+    "title": "Outbreak: Lost Hope"
   },
   "1035560": {
     "available": true,
@@ -290,6 +294,10 @@
   "1037590": {
     "available": true,
     "title": "Neptunia Shooter"
+  },
+  "1039060": {
+    "available": true,
+    "title": "pepeizq's Cities"
   },
   "1039280": {
     "available": true,
@@ -315,10 +323,6 @@
     "available": true,
     "title": "Dreamscaper"
   },
-  "1042010": {
-    "available": true,
-    "title": "OMEGA The Beginning  Episode 1"
-  },
   "1042380": {
     "available": true,
     "title": "Hundred Days – Winemaking Simulator"
@@ -342,10 +346,6 @@
   "1044980": {
     "available": true,
     "title": "Mech Mechanic Simulator"
-  },
-  "1045120": {
-    "available": true,
-    "title": "Brunch Club"
   },
   "1046790": {
     "available": true,
@@ -418,10 +418,6 @@
   "1053710": {
     "available": true,
     "title": "The Red Lantern"
-  },
-  "1054050": {
-    "available": true,
-    "title": "Hero must die. again"
   },
   "1054490": {
     "available": true,
@@ -531,10 +527,6 @@
     "available": true,
     "title": "New World: Aeternum"
   },
-  "1064070": {
-    "available": true,
-    "title": "OddBallers"
-  },
   "1064220": {
     "available": true,
     "title": "Halo: Reach"
@@ -578,10 +570,6 @@
   "1065310": {
     "available": true,
     "title": "Evil West"
-  },
-  "1065670": {
-    "available": true,
-    "title": "4004-022"
   },
   "1066030": {
     "available": true,
@@ -671,6 +659,10 @@
     "available": true,
     "title": "Oirbo"
   },
+  "1074830": {
+    "available": true,
+    "title": "Alcyone: The Last City"
+  },
   "1075550": {
     "available": true,
     "title": "Bite the Bullet"
@@ -758,6 +750,10 @@
   "1083310": {
     "available": true,
     "title": "OUTBUDDIES DX"
+  },
+  "1083350": {
+    "available": true,
+    "title": "SRX"
   },
   "1084160": {
     "available": true,
@@ -1071,6 +1067,10 @@
     "available": true,
     "title": "Yes, Your Grace"
   },
+  "1116050": {
+    "available": true,
+    "title": "Starminer"
+  },
   "1116170": {
     "available": true,
     "title": "CyberCorp"
@@ -1078,10 +1078,6 @@
   "1116580": {
     "available": true,
     "title": "Shady Part of Me"
-  },
-  "1117330": {
-    "available": true,
-    "title": "Bouncy Bob: Episode 2"
   },
   "1117670": {
     "available": true,
@@ -1107,6 +1103,10 @@
     "available": true,
     "title": "Cruel Bands Career"
   },
+  "1119710": {
+    "available": true,
+    "title": "looK INside  Chapter 1"
+  },
   "1119730": {
     "available": true,
     "title": "Ranch Simulator"
@@ -1126,10 +1126,6 @@
   "1120320": {
     "available": true,
     "title": "Builder Simulator"
-  },
-  "1120390": {
-    "available": true,
-    "title": "Tri6: Infinite"
   },
   "1120480": {
     "available": true,
@@ -1170,6 +1166,10 @@
   "1124300": {
     "available": true,
     "title": "HUMANKIND™"
+  },
+  "1124420": {
+    "available": true,
+    "title": "A Rats Quest  The Way Back Home  Season 1"
   },
   "1125890": {
     "available": true,
@@ -1234,6 +1234,10 @@
   "1132220": {
     "available": true,
     "title": "Iridion 3D"
+  },
+  "1132230": {
+    "available": true,
+    "title": "Iridion II"
   },
   "1133870": {
     "available": true,
@@ -1567,10 +1571,6 @@
     "available": true,
     "title": "Bullet Girls Phantasia"
   },
-  "1164250": {
-    "available": true,
-    "title": "Model Builder"
-  },
   "1164460": {
     "available": true,
     "title": "Monospaced Lovers"
@@ -1610,6 +1610,10 @@
   "1167750": {
     "available": true,
     "title": "The Lamplighters League"
+  },
+  "1167820": {
+    "available": true,
+    "title": "Airport Contraband"
   },
   "1168880": {
     "available": true,
@@ -1855,6 +1859,10 @@
     "available": true,
     "title": "Meet Your Maker"
   },
+  "1195070": {
+    "available": true,
+    "title": "Ninja JaJaMaru The Great Yokai Battle  Hell"
+  },
   "1195360": {
     "available": true,
     "title": "ReTurn  One Way Trip"
@@ -1903,6 +1911,10 @@
     "available": true,
     "title": "Deathground"
   },
+  "1200900": {
+    "available": true,
+    "title": "Crypto Against All Odds  Tower Defense"
+  },
   "1201230": {
     "available": true,
     "title": "Immortal Life"
@@ -1943,6 +1955,10 @@
     "available": true,
     "title": "Hop Step Sing! Astral Piece"
   },
+  "1205170": {
+    "available": true,
+    "title": "Super Magbot"
+  },
   "1205450": {
     "available": true,
     "title": "Turnip Boy Commits Tax Evasion"
@@ -1974,6 +1990,10 @@
   "1209410": {
     "available": true,
     "title": "King of Seas"
+  },
+  "1209650": {
+    "available": true,
+    "title": "The Island Story"
   },
   "1209970": {
     "available": true,
@@ -2114,10 +2134,6 @@
   "1227690": {
     "available": true,
     "title": "Severed Steel"
-  },
-  "1228410": {
-    "available": true,
-    "title": "WATCH"
   },
   "1228500": {
     "available": true,
@@ -2283,6 +2299,10 @@
     "available": true,
     "title": "Terraformers"
   },
+  "1245000": {
+    "available": true,
+    "title": "Poly Duels"
+  },
   "1245560": {
     "available": true,
     "title": "Roots of Pacha"
@@ -2334,10 +2354,6 @@
   "1253220": {
     "available": true,
     "title": "The Gold River Project"
-  },
-  "1253620": {
-    "available": true,
-    "title": "VE GSIM Tower Crane Simulator"
   },
   "1254320": {
     "available": true,
@@ -2611,6 +2627,10 @@
     "available": true,
     "title": "Autopsy Simulator"
   },
+  "1283370": {
+    "available": true,
+    "title": "A Painter's Tale: Curon, 1950"
+  },
   "1283400": {
     "available": true,
     "title": "Steelrising"
@@ -2710,10 +2730,6 @@
   "1293160": {
     "available": true,
     "title": "The Medium"
-  },
-  "1293460": {
-    "available": true,
-    "title": "Ash of Gods: The Way"
   },
   "1293540": {
     "available": true,
@@ -2930,6 +2946,10 @@
   "1316830": {
     "available": true,
     "title": "Simply Puzzles: Codewords"
+  },
+  "1316950": {
+    "available": true,
+    "title": "VE FPSO TOUR in VR"
   },
   "1318240": {
     "available": true,
@@ -3179,10 +3199,6 @@
     "available": true,
     "title": "Gangs of Sherwood"
   },
-  "1351210": {
-    "available": true,
-    "title": "Gord"
-  },
   "1351240": {
     "available": true,
     "title": "Taxi Life: A City Driving Simulator"
@@ -3243,10 +3259,6 @@
     "available": true,
     "title": "PogoChamp"
   },
-  "1358020": {
-    "available": true,
-    "title": "41 Hours"
-  },
   "1358710": {
     "available": true,
     "title": "Battle Cry of Freedom"
@@ -3274,10 +3286,6 @@
   "1361510": {
     "available": true,
     "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge"
-  },
-  "1362560": {
-    "available": true,
-    "title": "Fire Commander"
   },
   "1363080": {
     "available": true,
@@ -3338,10 +3346,6 @@
   "1368130": {
     "available": true,
     "title": "Park Beyond"
-  },
-  "1368140": {
-    "available": true,
-    "title": "Corsair Cove"
   },
   "1368820": {
     "available": true,
@@ -3431,6 +3435,10 @@
     "available": true,
     "title": "Black Geyser: Couriers of Darkness"
   },
+  "1375750": {
+    "available": true,
+    "title": "Regions of Ruin: Runegate"
+  },
   "1376200": {
     "available": true,
     "title": "KARMA: The Dark World"
@@ -3447,6 +3455,10 @@
     "available": true,
     "title": "Crash Bandicoot™ 4: It’s About Time"
   },
+  "1380060": {
+    "available": true,
+    "title": "Urban Trial Tricky™ Deluxe Edition"
+  },
   "1380650": {
     "available": true,
     "title": "Draft of Darkness"
@@ -3454,6 +3466,10 @@
   "1380910": {
     "available": true,
     "title": "Stardeus"
+  },
+  "1381850": {
+    "available": true,
+    "title": "Strategic Mind: Fight for Freedom"
   },
   "1382070": {
     "available": true,
@@ -3578,10 +3594,6 @@
   "1402900": {
     "available": true,
     "title": "Twilight Memoria"
-  },
-  "1403110": {
-    "available": true,
-    "title": "Primeval"
   },
   "1403310": {
     "available": true,
@@ -3730,10 +3742,6 @@
   "1429850": {
     "available": true,
     "title": "Sumerian Six"
-  },
-  "1430120": {
-    "available": true,
-    "title": "Moving Letters"
   },
   "1430190": {
     "available": true,
@@ -4055,6 +4063,10 @@
     "available": true,
     "title": "Heavy Cargo  The Truck Simulator"
   },
+  "1475310": {
+    "available": true,
+    "title": "Factory Magnate"
+  },
   "1475810": {
     "available": true,
     "title": "Ghostwire: Tokyo"
@@ -4326,10 +4338,6 @@
   "1516360": {
     "available": true,
     "title": "Red Galaxy"
-  },
-  "1516940": {
-    "available": true,
-    "title": "Evil Seal"
   },
   "15170": {
     "available": true,
@@ -4619,6 +4627,14 @@
     "available": true,
     "title": "Forza Horizon 5"
   },
+  "1551980": {
+    "available": true,
+    "title": "Clive Barker's Hellraiser: Revival"
+  },
+  "1552060": {
+    "available": true,
+    "title": "Sockpuppet Noir"
+  },
   "1552080": {
     "available": true,
     "title": "Deepest Chamber: Resurrection"
@@ -4787,10 +4803,6 @@
     "available": true,
     "title": "Sins of a Solar Empire II"
   },
-  "1577250": {
-    "available": true,
-    "title": "The Chant"
-  },
   "1578160": {
     "available": true,
     "title": "Bots Are Stupid"
@@ -4859,6 +4871,10 @@
     "available": true,
     "title": "Blon"
   },
+  "1583000": {
+    "available": true,
+    "title": "Theofil"
+  },
   "1583230": {
     "available": true,
     "title": "High On Life"
@@ -4902,10 +4918,6 @@
   "1587130": {
     "available": true,
     "title": "Blood West"
-  },
-  "1587570": {
-    "available": true,
-    "title": "Completely Stretchy"
   },
   "1588550": {
     "available": true,
@@ -4982,6 +4994,10 @@
   "1594460": {
     "available": true,
     "title": "I See Red"
+  },
+  "1594810": {
+    "available": true,
+    "title": "ASMR LIGHTness  Light painting"
   },
   "1596170": {
     "available": true,
@@ -5095,6 +5111,10 @@
     "available": true,
     "title": "Planet of Lana"
   },
+  "1608330": {
+    "available": true,
+    "title": "A-Spec First Assault"
+  },
   "1608450": {
     "available": true,
     "title": "Hellslave"
@@ -5106,6 +5126,10 @@
   "1608640": {
     "available": true,
     "title": "OTXO"
+  },
+  "1609580": {
+    "available": true,
+    "title": "Fragments Of A Mind"
   },
   "1610460": {
     "available": true,
@@ -5527,10 +5551,6 @@
     "available": true,
     "title": "Train Yard Builder"
   },
-  "1675260": {
-    "available": true,
-    "title": "Among the Trolls"
-  },
   "1675620": {
     "available": true,
     "title": "Last Light"
@@ -5554,6 +5574,10 @@
   "1677770": {
     "available": true,
     "title": "The Case of the Golden Idol"
+  },
+  "1677840": {
+    "available": true,
+    "title": "Color Your World"
   },
   "1677970": {
     "available": true,
@@ -5603,10 +5627,6 @@
     "available": true,
     "title": "Capcom Fighting Collection"
   },
-  "1686230": {
-    "available": true,
-    "title": "Mayday: The Survival Island"
-  },
   "1689390": {
     "available": true,
     "title": "Mythrealm"
@@ -5618,6 +5638,10 @@
   "1691320": {
     "available": true,
     "title": "Hellbreach: Vegas"
+  },
+  "1691750": {
+    "available": true,
+    "title": "Sky Oceans: Wings for Hire"
   },
   "1692240": {
     "available": true,
@@ -5659,6 +5683,10 @@
     "available": true,
     "title": "Clanfolk"
   },
+  "1701330": {
+    "available": true,
+    "title": "Sokobond Express"
+  },
   "1701380": {
     "available": true,
     "title": "Cricket 22"
@@ -5682,10 +5710,6 @@
   "1704550": {
     "available": true,
     "title": "TEST RE"
-  },
-  "1706510": {
-    "available": true,
-    "title": "Songs of Glimmerwick"
   },
   "1707120": {
     "available": true,
@@ -6363,10 +6387,6 @@
     "available": true,
     "title": "Polylithic"
   },
-  "1839190": {
-    "available": true,
-    "title": "House Flipper Pets VR"
-  },
   "1839940": {
     "available": true,
     "title": "Dakar Desert Rally"
@@ -6386,6 +6406,10 @@
   "1843310": {
     "available": true,
     "title": "Funko Fusion"
+  },
+  "1843540": {
+    "available": true,
+    "title": "Akimbot"
   },
   "1843710": {
     "available": true,
@@ -6471,10 +6495,6 @@
     "available": true,
     "title": "Rhapsody: A Musical Adventure"
   },
-  "1866640": {
-    "available": true,
-    "title": "Kronos"
-  },
   "1866980": {
     "available": true,
     "title": "Worlds of Aria"
@@ -6535,10 +6555,6 @@
     "available": true,
     "title": "Saloon Simulator"
   },
-  "1879270": {
-    "available": true,
-    "title": "Into the Crypt"
-  },
   "1880470": {
     "available": true,
     "title": "The Inquisitor"
@@ -6574,6 +6590,10 @@
   "1894430": {
     "available": true,
     "title": "Plan B: Terraform"
+  },
+  "1894730": {
+    "available": true,
+    "title": "Asterix  Obelix XXXL  The Ram From Hibernia"
   },
   "1894790": {
     "available": true,
@@ -6671,6 +6691,10 @@
     "available": true,
     "title": "Autonauts vs Piratebots"
   },
+  "1908640": {
+    "available": true,
+    "title": "NeonHAT"
+  },
   "1911220": {
     "available": true,
     "title": "Smurfs Kart"
@@ -6715,6 +6739,10 @@
     "available": true,
     "title": "Sword and Fairy Inn 2"
   },
+  "1919720": {
+    "available": true,
+    "title": "Crimson Dawn"
+  },
   "1920100": {
     "available": true,
     "title": "Backfirewall_"
@@ -6722,10 +6750,6 @@
   "1920430": {
     "available": true,
     "title": "FUMES"
-  },
-  "1921340": {
-    "available": true,
-    "title": "Fallen Legion Revenants"
   },
   "1921980": {
     "available": true,
@@ -6843,10 +6867,6 @@
     "available": true,
     "title": "Age of Mythology: Retold"
   },
-  "1937110": {
-    "available": true,
-    "title": "Tetra Tactics"
-  },
   "1937230": {
     "available": true,
     "title": "Shatter Remastered Deluxe"
@@ -6915,6 +6935,10 @@
     "available": true,
     "title": "Sherlock Holmes The Awakened"
   },
+  "1950930": {
+    "available": true,
+    "title": "The Golden Eyed Ghosts"
+  },
   "1951230": {
     "available": true,
     "title": "Pizza Possum"
@@ -6951,10 +6975,6 @@
     "available": true,
     "title": "Kingdom Eighties"
   },
-  "1957940": {
-    "available": true,
-    "title": "Kokoro Ultimate"
-  },
   "1959440": {
     "available": true,
     "title": "Balance Knight"
@@ -6970,6 +6990,10 @@
   "1961850": {
     "available": true,
     "title": "Toroban"
+  },
+  "1962020": {
+    "available": true,
+    "title": "Space Tournament"
   },
   "1962663": {
     "available": true,
@@ -6995,6 +7019,10 @@
     "available": true,
     "title": "Strategic Command: American Civil War"
   },
+  "1966410": {
+    "available": true,
+    "title": "Aphelion"
+  },
   "1966420": {
     "available": true,
     "title": "Harmony: The Fall of Reverie"
@@ -7015,13 +7043,17 @@
     "available": true,
     "title": "Enter the Chronosphere"
   },
+  "1969820": {
+    "available": true,
+    "title": "Legacy of Sin: Blood Oath"
+  },
+  "1970220": {
+    "available": true,
+    "title": "Walk Hero"
+  },
   "1971650": {
     "available": true,
     "title": "OCTOPATH TRAVELER II"
-  },
-  "1973310": {
-    "available": true,
-    "title": "Phoenix Springs"
   },
   "1975660": {
     "available": true,
@@ -7099,10 +7131,6 @@
     "available": true,
     "title": "SpellRogue"
   },
-  "1991010": {
-    "available": true,
-    "title": "Beautiful Ukraine"
-  },
   "1993180": {
     "available": true,
     "title": "Quilts and Cats of Calico"
@@ -7179,6 +7207,10 @@
     "available": true,
     "title": "Rhapsody II: Ballad of the Little Princess"
   },
+  "2002880": {
+    "available": true,
+    "title": "Rhapsody III: Memories of Marl Kingdom"
+  },
   "200370": {
     "available": true,
     "title": "A Game of Dwarves"
@@ -7206,6 +7238,10 @@
   "2005160": {
     "available": true,
     "title": "Naheulbeuk's Dungeon Master"
+  },
+  "2005410": {
+    "available": true,
+    "title": "Advent Calendar: Puzzle Edition"
   },
   "2005690": {
     "available": true,
@@ -7262,10 +7298,6 @@
   "2014780": {
     "available": true,
     "title": "X-Plane 12"
-  },
-  "2014930": {
-    "available": true,
-    "title": "A Last will and Testament: Adventure"
   },
   "2015240": {
     "available": true,
@@ -7435,6 +7467,10 @@
     "available": true,
     "title": "LONESTAR"
   },
+  "2057690": {
+    "available": true,
+    "title": "Schmaragon"
+  },
   "2057760": {
     "available": true,
     "title": "Esoteric Ebb"
@@ -7482,6 +7518,10 @@
   "2060590": {
     "available": true,
     "title": "Wilmot Works It Out"
+  },
+  "2062030": {
+    "available": true,
+    "title": "Code Alkonost: Awakening of Evil"
   },
   "206230": {
     "available": true,
@@ -7571,6 +7611,10 @@
     "available": true,
     "title": "Rogue: Genesia"
   },
+  "2068100": {
+    "available": true,
+    "title": "Ultimate Fishing® Online"
+  },
   "2068280": {
     "available": true,
     "title": "Nordic Ashes: Survivors of Ragnarok"
@@ -7638,10 +7682,6 @@
   "2077650": {
     "available": true,
     "title": "Amok Runner"
-  },
-  "2078070": {
-    "available": true,
-    "title": "Puzzling Wild IQ Test"
   },
   "2078230": {
     "available": true,
@@ -7735,10 +7775,6 @@
     "available": true,
     "title": "Blades of Fire"
   },
-  "2091410": {
-    "available": true,
-    "title": "March of Shrooms"
-  },
   "2091620": {
     "available": true,
     "title": "Septaroad Voyager"
@@ -7766,6 +7802,10 @@
   "2095340": {
     "available": true,
     "title": "Road 96 Mile 0"
+  },
+  "2095420": {
+    "available": true,
+    "title": "Bus Bound"
   },
   "2096030": {
     "available": true,
@@ -7874,10 +7914,6 @@
   "2109370": {
     "available": true,
     "title": "The Great War: Western Front™"
-  },
-  "2109390": {
-    "available": true,
-    "title": "Overboss"
   },
   "2109510": {
     "available": true,
@@ -8031,10 +8067,6 @@
     "available": true,
     "title": "South Park™: The Stick of Truth™"
   },
-  "2137880": {
-    "available": true,
-    "title": "Ink Inside"
-  },
   "2138610": {
     "available": true,
     "title": "The Legend of Heroes: Trails through Daybreak"
@@ -8087,6 +8119,10 @@
     "available": true,
     "title": "Ghostrunner 2"
   },
+  "2144830": {
+    "available": true,
+    "title": "Voodolls"
+  },
   "2144910": {
     "available": true,
     "title": "Blueprints"
@@ -8103,6 +8139,10 @@
     "available": true,
     "title": "Siegebreaker"
   },
+  "2146570": {
+    "available": true,
+    "title": "RKGK  Rakugaki"
+  },
   "214730": {
     "available": true,
     "title": "Space Rangers HD: A War Apart"
@@ -8114,10 +8154,6 @@
   "214830": {
     "available": true,
     "title": "Half Minute Hero: Super Mega Neo Climax Ultimate Boy"
-  },
-  "2151530": {
-    "available": true,
-    "title": "YOU ARE THE DINNER"
   },
   "215280": {
     "available": true,
@@ -8142,6 +8178,10 @@
   "2157830": {
     "available": true,
     "title": "John Carpenter's Toxic Commando"
+  },
+  "2158160": {
+    "available": true,
+    "title": "Tales of Mathasia"
   },
   "215870": {
     "available": true,
@@ -8199,6 +8239,10 @@
     "available": true,
     "title": "Sniper Elite: Resistance"
   },
+  "2169930": {
+    "available": true,
+    "title": "RType Tactics I  II Cosmos"
+  },
   "217140": {
     "available": true,
     "title": "Rise of the Triad"
@@ -8251,6 +8295,10 @@
     "available": true,
     "title": "New Heights: Realistic Climbing and Bouldering"
   },
+  "2179490": {
+    "available": true,
+    "title": "Ravenous Horde"
+  },
   "2181610": {
     "available": true,
     "title": "Heretic's Fork"
@@ -8278,10 +8326,6 @@
   "2184580": {
     "available": true,
     "title": "Memories Off6 Twave"
-  },
-  "2184590": {
-    "available": true,
-    "title": "Memories Off Yubikiri No Kioku"
   },
   "2184620": {
     "available": true,
@@ -8355,6 +8399,10 @@
     "available": true,
     "title": "Vampires: Bloodlord Rising"
   },
+  "2191610": {
+    "available": true,
+    "title": "Orbital Cargo Division"
+  },
   "219190": {
     "available": true,
     "title": "Ultratron"
@@ -8415,9 +8463,9 @@
     "available": true,
     "title": "New Cycle"
   },
-  "2198570": {
+  "2199080": {
     "available": true,
-    "title": "Neopunk"
+    "title": "STARBITES"
   },
   "2199420": {
     "available": true,
@@ -8462,10 +8510,6 @@
   "2206270": {
     "available": true,
     "title": "Vampire Hunters"
-  },
-  "2206490": {
-    "available": true,
-    "title": "Ruined Kingdom"
   },
   "2207440": {
     "available": true,
@@ -8647,10 +8691,6 @@
     "available": true,
     "title": "Insurgency"
   },
-  "2229350": {
-    "available": true,
-    "title": "Someday Youll Return Directors Cut"
-  },
   "222940": {
     "available": true,
     "title": "The King of Fighters XIII"
@@ -8691,6 +8731,10 @@
     "available": true,
     "title": "A Quiet Place: The Road Ahead"
   },
+  "223430": {
+    "available": true,
+    "title": "Miner Wars 2081"
+  },
   "223470": {
     "available": true,
     "title": "POSTAL 2"
@@ -8706,10 +8750,6 @@
   "2236300": {
     "available": true,
     "title": "Grand Emprise: Time Travel Survival"
-  },
-  "2237320": {
-    "available": true,
-    "title": "Dwarf Delve"
   },
   "223750": {
     "available": true,
@@ -8807,6 +8847,10 @@
     "available": true,
     "title": "Brutal Legend"
   },
+  "2252870": {
+    "available": true,
+    "title": "Tactical Vengeance: Play The Games"
+  },
   "225300": {
     "available": true,
     "title": "Tomb Raider II"
@@ -8835,6 +8879,10 @@
     "available": true,
     "title": "Permafrost"
   },
+  "2255370": {
+    "available": true,
+    "title": "Directive 8020"
+  },
   "225540": {
     "available": true,
     "title": "Just Cause™ 3"
@@ -8846,6 +8894,10 @@
   "2257010": {
     "available": true,
     "title": "Creeper World IXE"
+  },
+  "2257790": {
+    "available": true,
+    "title": "Trapers Platformer"
   },
   "2258500": {
     "available": true,
@@ -8862,6 +8914,10 @@
   "22610": {
     "available": true,
     "title": "Alien Breed: Impact"
+  },
+  "2262020": {
+    "available": true,
+    "title": "Exo Rally Championship"
   },
   "2264340": {
     "available": true,
@@ -9243,6 +9299,10 @@
     "available": true,
     "title": "Broken Age"
   },
+  "2328310": {
+    "available": true,
+    "title": "CUSTOM MECH WARS"
+  },
   "232890": {
     "available": true,
     "title": "Stronghold Crusader 2"
@@ -9255,10 +9315,6 @@
     "available": true,
     "title": "Thunder Wolves"
   },
-  "2330110": {
-    "available": true,
-    "title": "Yerba Buena"
-  },
   "233230": {
     "available": true,
     "title": "Kairo"
@@ -9266,10 +9322,6 @@
   "233270": {
     "available": true,
     "title": "Far Cry 3 - Blood Dragon"
-  },
-  "2333000": {
-    "available": true,
-    "title": "Silver Pines"
   },
   "2333510": {
     "available": true,
@@ -9322,6 +9374,10 @@
   "2339260": {
     "available": true,
     "title": "Voltorometer Recharged"
+  },
+  "2340980": {
+    "available": true,
+    "title": "Project Colored Mountains"
   },
   "234190": {
     "available": true,
@@ -9647,6 +9703,10 @@
     "available": true,
     "title": "The Dead Await"
   },
+  "2393770": {
+    "available": true,
+    "title": "Bang Average Football  Play Manage Create"
+  },
   "2394300": {
     "available": true,
     "title": "Monster Run: Downfall of the Empire"
@@ -9743,6 +9803,10 @@
     "available": true,
     "title": "Trash Goblin"
   },
+  "2409500": {
+    "available": true,
+    "title": "Inspector Gadget  MAD Time Party"
+  },
   "240970": {
     "available": true,
     "title": "Half Minute Hero: The Second Coming"
@@ -9778,10 +9842,6 @@
   "2414270": {
     "available": true,
     "title": "Sunderfolk"
-  },
-  "2417470": {
-    "available": true,
-    "title": "Beastro"
   },
   "241760": {
     "available": true,
@@ -9991,10 +10051,6 @@
     "available": true,
     "title": "Doomies Damikira"
   },
-  "2447030": {
-    "available": true,
-    "title": "Planetiles"
-  },
   "2448020": {
     "available": true,
     "title": "Yooka-Replaylee"
@@ -10018,6 +10074,10 @@
   "2451010": {
     "available": true,
     "title": "Project Hunt"
+  },
+  "2451680": {
+    "available": true,
+    "title": "SCP  The Mystery Man"
   },
   "245170": {
     "available": true,
@@ -10234,10 +10294,6 @@
   "2492040": {
     "available": true,
     "title": "FATAL FURY: City of the Wolves"
-  },
-  "2492050": {
-    "available": true,
-    "title": "Realm of the Dead"
   },
   "249230": {
     "available": true,
@@ -10475,6 +10531,10 @@
     "available": true,
     "title": "Altarium"
   },
+  "2524850": {
+    "available": true,
+    "title": "Denshattack!"
+  },
   "252490": {
     "available": true,
     "title": "Rust"
@@ -10527,10 +10587,6 @@
     "available": true,
     "title": "Riot Control Simulator: Rookie Day"
   },
-  "2535820": {
-    "available": true,
-    "title": "Arkanoid  Eternal Battle  Battle Royale F2P Edition"
-  },
   "2535950": {
     "available": true,
     "title": "Battlestar Galactica: Scattered Hopes"
@@ -10542,6 +10598,14 @@
   "2536600": {
     "available": true,
     "title": "Dusty Derby"
+  },
+  "2536720": {
+    "available": true,
+    "title": "U.V.S. Nirmana"
+  },
+  "2537470": {
+    "available": true,
+    "title": "Vultures  Scavengers of Death"
   },
   "2537590": {
     "available": true,
@@ -10623,6 +10687,10 @@
     "available": true,
     "title": "Truck Racer"
   },
+  "256190": {
+    "available": true,
+    "title": "Enemy Front"
+  },
   "256290": {
     "available": true,
     "title": "Child of Light"
@@ -10678,6 +10746,10 @@
   "2573610": {
     "available": true,
     "title": "ImpossiBowl"
+  },
+  "2573670": {
+    "available": true,
+    "title": "Fragment: A Story in Growing"
   },
   "257420": {
     "available": true,
@@ -10751,6 +10823,10 @@
     "available": true,
     "title": "Promise Mascot Agency"
   },
+  "2587130": {
+    "available": true,
+    "title": "Outbreak The Fedora Files: What Lydia Knows"
+  },
   "2587170": {
     "available": true,
     "title": "Railbreak"
@@ -10771,9 +10847,17 @@
     "available": true,
     "title": "Supreme Ruler 2020 Gold"
   },
+  "2591230": {
+    "available": true,
+    "title": "MEAT-GRINDER"
+  },
   "2591280": {
     "available": true,
     "title": "F1® Manager 2024"
+  },
+  "2593780": {
+    "available": true,
+    "title": "ReLord  Tales of Adventure"
   },
   "259530": {
     "available": true,
@@ -10782,10 +10866,6 @@
   "2595700": {
     "available": true,
     "title": "IDILI"
-  },
-  "2595930": {
-    "available": true,
-    "title": "Jigsaw Advent Calendar"
   },
   "259600": {
     "available": true,
@@ -10830,6 +10910,10 @@
   "2604480": {
     "available": true,
     "title": "City Transport Simulator Tram"
+  },
+  "2605790": {
+    "available": true,
+    "title": "Deep Rock Galactic: Rogue Core"
   },
   "2607060": {
     "available": true,
@@ -10923,6 +11007,10 @@
     "available": true,
     "title": "Crimsonland"
   },
+  "262850": {
+    "available": true,
+    "title": "The Journey Down: Chapter Two"
+  },
   "2628570": {
     "available": true,
     "title": "Stellar Settlers: Space Base Builder"
@@ -10982,10 +11070,6 @@
   "2643810": {
     "available": true,
     "title": "Betrayal Beach"
-  },
-  "2644100": {
-    "available": true,
-    "title": "Allogloom"
   },
   "2644240": {
     "available": true,
@@ -11083,10 +11167,6 @@
     "available": true,
     "title": "Supermarket Simulator"
   },
-  "2673450": {
-    "available": true,
-    "title": "Mr. Sanna Clozz"
-  },
   "2674590": {
     "available": true,
     "title": "Beltmatic"
@@ -11103,9 +11183,9 @@
     "available": true,
     "title": "Indiana Jones and the Great Circle"
   },
-  "2678160": {
+  "2678460": {
     "available": true,
-    "title": "Pearls of Atlantis: The Cove"
+    "title": "Detective Dave 3D RPG"
   },
   "267900": {
     "available": true,
@@ -11122,6 +11202,10 @@
   "2680010": {
     "available": true,
     "title": "The First Berserker: Khazan"
+  },
+  "2681030": {
+    "available": true,
+    "title": "Outbound"
   },
   "2682270": {
     "available": true,
@@ -11223,6 +11307,10 @@
     "available": true,
     "title": "X-Plane 11"
   },
+  "2702260": {
+    "available": true,
+    "title": "Map Map  A Game About Maps"
+  },
   "2703100": {
     "available": true,
     "title": "Kubikon 3D"
@@ -11295,9 +11383,13 @@
     "available": true,
     "title": "Star Control®: Origins"
   },
-  "2713000": {
+  "2712750": {
     "available": true,
-    "title": "Resonance: A Plague Tale Legacy"
+    "title": "Magic of Runes Hidden Object Game"
+  },
+  "2713550": {
+    "available": true,
+    "title": "Cursed Dawn"
   },
   "2714620": {
     "available": true,
@@ -11331,17 +11423,9 @@
     "available": true,
     "title": "Aveyond 3-1: Lord of Twilight"
   },
-  "2721300": {
-    "available": true,
-    "title": "Suramon"
-  },
   "2721530": {
     "available": true,
     "title": "Afterplace"
-  },
-  "2722610": {
-    "available": true,
-    "title": "Grand Emprise 2: Portals Apart"
   },
   "272270": {
     "available": true,
@@ -11370,6 +11454,10 @@
   "2737070": {
     "available": true,
     "title": "Crime Simulator"
+  },
+  "2738170": {
+    "available": true,
+    "title": "Edge of Memories"
   },
   "2738430": {
     "available": true,
@@ -11459,10 +11547,6 @@
     "available": true,
     "title": "No Sleep For Kaname Date  From AI THE SOMNIUM FILES"
   },
-  "2752350": {
-    "available": true,
-    "title": "Deep Crafter"
-  },
   "2753000": {
     "available": true,
     "title": "GOALS"
@@ -11511,6 +11595,10 @@
     "available": true,
     "title": "No Man's Sky"
   },
+  "2760560": {
+    "available": true,
+    "title": "Cthulhu: The Cosmic Abyss"
+  },
   "2760580": {
     "available": true,
     "title": "Mars Attracts"
@@ -11547,6 +11635,10 @@
     "available": true,
     "title": "Mordheim: City of the Damned"
   },
+  "2769240": {
+    "available": true,
+    "title": "Wax Heads"
+  },
   "2769570": {
     "available": true,
     "title": "Fable"
@@ -11554,6 +11646,10 @@
   "2769820": {
     "available": true,
     "title": "Trappist"
+  },
+  "2772380": {
+    "available": true,
+    "title": "Empty Skull"
   },
   "2772990": {
     "available": true,
@@ -11663,10 +11759,6 @@
     "available": true,
     "title": "The Midnight Walkers"
   },
-  "2796130": {
-    "available": true,
-    "title": "KIBORG: Arena"
-  },
   "2796390": {
     "available": true,
     "title": "Games Advent Calendar 2024"
@@ -11706,10 +11798,6 @@
   "2802660": {
     "available": true,
     "title": "Forest Ranger Simulator  Apprenticeship"
-  },
-  "2802710": {
-    "available": true,
-    "title": "Quantum Odyssey"
   },
   "2802740": {
     "available": true,
@@ -11786,6 +11874,10 @@
   "2814990": {
     "available": true,
     "title": "Screamer"
+  },
+  "2815080": {
+    "available": true,
+    "title": "Forgotten 23"
   },
   "2815610": {
     "available": true,
@@ -11883,10 +11975,6 @@
     "available": true,
     "title": "Death Howl"
   },
-  "2826790": {
-    "available": true,
-    "title": "Stormforge"
-  },
   "2827200": {
     "available": true,
     "title": "MIMESIS"
@@ -11906,10 +11994,6 @@
   "2828590": {
     "available": true,
     "title": "The Haunting of Joni Evers"
-  },
-  "2828710": {
-    "available": true,
-    "title": "Valor Mortis"
   },
   "282900": {
     "available": true,
@@ -12071,6 +12155,10 @@
     "available": true,
     "title": "Find 101 Doomers"
   },
+  "2870790": {
+    "available": true,
+    "title": "Dumpster Gang"
+  },
   "2871440": {
     "available": true,
     "title": "Squeakross: Home Squeak Home"
@@ -12078,10 +12166,6 @@
   "2871520": {
     "available": true,
     "title": "Deep Dish Dungeon"
-  },
-  "2872600": {
-    "available": true,
-    "title": "Colonies of The Remnant"
   },
   "2873660": {
     "available": true,
@@ -12147,10 +12231,6 @@
     "available": true,
     "title": "Fluffy Sailors"
   },
-  "2887580": {
-    "available": true,
-    "title": "Active Matter"
-  },
   "2888540": {
     "available": true,
     "title": "Absolute-Full-Life"
@@ -12170,6 +12250,10 @@
   "2891310": {
     "available": true,
     "title": "Genome Guardian"
+  },
+  "2891520": {
+    "available": true,
+    "title": "Deep Dark Wrath"
   },
   "2892380": {
     "available": true,
@@ -12311,10 +12395,6 @@
     "available": true,
     "title": "Arsene Lupin  Once a Thief"
   },
-  "2923130": {
-    "available": true,
-    "title": "Kunkun Terror Express"
-  },
   "2924040": {
     "available": true,
     "title": "Nimbusfall"
@@ -12339,9 +12419,9 @@
     "available": true,
     "title": "MONOPOLY 2024"
   },
-  "2932150": {
+  "2929250": {
     "available": true,
-    "title": "Life Below"
+    "title": "over the hill"
   },
   "2933080": {
     "available": true,
@@ -12391,9 +12471,21 @@
     "available": true,
     "title": "Tower Networking Inc."
   },
+  "2940150": {
+    "available": true,
+    "title": "Kill Cast"
+  },
   "294100": {
     "available": true,
     "title": "RimWorld"
+  },
+  "2941360": {
+    "available": true,
+    "title": "Pie in the Sky"
+  },
+  "2941900": {
+    "available": true,
+    "title": "Valor & Blade"
   },
   "2942700": {
     "available": true,
@@ -12410,10 +12502,6 @@
   "2943740": {
     "available": true,
     "title": "Prologue: Go Wayback!"
-  },
-  "2944590": {
-    "available": true,
-    "title": "Chowdown Kitty"
   },
   "2946720": {
     "available": true,
@@ -12450,6 +12538,10 @@
   "2958970": {
     "available": true,
     "title": "The Thing Remastered"
+  },
+  "2959770": {
+    "available": true,
+    "title": "Duck Side of the Moon"
   },
   "2960490": {
     "available": true,
@@ -12607,10 +12699,6 @@
     "available": true,
     "title": "While Mom's Away"
   },
-  "3002130": {
-    "available": true,
-    "title": "Theos: Cities Of Myth"
-  },
   "300380": {
     "available": true,
     "title": "Road Redemption"
@@ -12631,10 +12719,6 @@
     "available": true,
     "title": "Infinifactory"
   },
-  "3006080": {
-    "available": true,
-    "title": "Aris Arcanum"
-  },
   "300620": {
     "available": true,
     "title": "Flyhunter Origins"
@@ -12654,6 +12738,10 @@
   "3010460": {
     "available": true,
     "title": "Backroom Company"
+  },
+  "3010850": {
+    "available": true,
+    "title": "Gears of War: E-Day"
   },
   "301220": {
     "available": true,
@@ -12698,10 +12786,6 @@
   "302130": {
     "available": true,
     "title": "Brink of Consciousness Dorian Gray Syndrome Collectors Edition"
-  },
-  "3025590": {
-    "available": true,
-    "title": "TRON: Catalyst"
   },
   "3026450": {
     "available": true,
@@ -12771,6 +12855,10 @@
     "available": true,
     "title": "Qora"
   },
+  "3044790": {
+    "available": true,
+    "title": "Plentiful"
+  },
   "304690": {
     "available": true,
     "title": "Star Sonata 2"
@@ -12803,10 +12891,6 @@
     "available": true,
     "title": "Cult of the Dragon"
   },
-  "3054440": {
-    "available": true,
-    "title": "Short Snow  Cold Survival Game"
-  },
   "3054690": {
     "available": true,
     "title": "NORSE: Oath of Blood"
@@ -12814,6 +12898,10 @@
   "305620": {
     "available": true,
     "title": "The Long Dark"
+  },
+  "3056840": {
+    "available": true,
+    "title": "A Bumpy Ride"
   },
   "3057670": {
     "available": true,
@@ -12883,10 +12971,6 @@
     "available": true,
     "title": "Aquatic Store Simulator"
   },
-  "307590": {
-    "available": true,
-    "title": "Penarium"
-  },
   "307600": {
     "available": true,
     "title": "Chainsaw Warrior: Lords of the Night"
@@ -12899,6 +12983,10 @@
     "available": true,
     "title": "Back to Bed"
   },
+  "3080560": {
+    "available": true,
+    "title": "Graphite"
+  },
   "308060": {
     "available": true,
     "title": "Black The Fall"
@@ -12910,10 +12998,6 @@
   "3081000": {
     "available": true,
     "title": "Ember's Verge"
-  },
-  "3081330": {
-    "available": true,
-    "title": "Bythzkel-Sombréa🤗😹👩‍🦽​​📶​"
   },
   "3084260": {
     "available": true,
@@ -13055,6 +13139,10 @@
     "available": true,
     "title": "Swordia"
   },
+  "3116230": {
+    "available": true,
+    "title": "Abashed"
+  },
   "3116640": {
     "available": true,
     "title": "Torque Drift 2"
@@ -13070,6 +13158,10 @@
   "3117820": {
     "available": true,
     "title": "Sultan's Game"
+  },
+  "3119540": {
+    "available": true,
+    "title": "Scriptorium: Master of Manuscripts"
   },
   "3120460": {
     "available": true,
@@ -13167,6 +13259,10 @@
     "available": true,
     "title": "Conarium"
   },
+  "3139070": {
+    "available": true,
+    "title": "Peter Pan: Hidden Objects"
+  },
   "314010": {
     "available": true,
     "title": "Boid"
@@ -13242,6 +13338,10 @@
   "3161310": {
     "available": true,
     "title": "Hela: of Mice & Magic"
+  },
+  "3162390": {
+    "available": true,
+    "title": "CoffeeShop Simulator"
   },
   "3163560": {
     "available": true,
@@ -13367,6 +13467,10 @@
     "available": true,
     "title": "Spectacular Team: Assemble"
   },
+  "3204330": {
+    "available": true,
+    "title": "County of Fortune"
+  },
   "3205380": {
     "available": true,
     "title": "Omelet You Cook"
@@ -13374,10 +13478,6 @@
   "3206410": {
     "available": true,
     "title": "The Sinking Forest"
-  },
-  "3209020": {
-    "available": true,
-    "title": "cr4ckr"
   },
   "3211750": {
     "available": true,
@@ -13439,6 +13539,10 @@
     "available": true,
     "title": "Guns, Gore & Cannoli"
   },
+  "3222640": {
+    "available": true,
+    "title": "Wild West Pioneers"
+  },
   "3223000": {
     "available": true,
     "title": "Roombattle"
@@ -13458,6 +13562,10 @@
   "3225420": {
     "available": true,
     "title": "Recharge"
+  },
+  "3225860": {
+    "available": true,
+    "title": "Super Ricko’s Islands"
   },
   "3228590": {
     "available": true,
@@ -13539,9 +13647,17 @@
     "available": true,
     "title": "Total War: ATTILA"
   },
+  "3256790": {
+    "available": true,
+    "title": "Satelital"
+  },
   "3256850": {
     "available": true,
     "title": "Tic Tactic"
+  },
+  "3259780": {
+    "available": true,
+    "title": "FINAL FANTASY RESONANCE"
   },
   "3260": {
     "available": true,
@@ -13595,14 +13711,6 @@
     "available": true,
     "title": "Shroom and Gloom"
   },
-  "3272970": {
-    "available": true,
-    "title": "Mars Clicker"
-  },
-  "3273260": {
-    "available": true,
-    "title": "Lost Host"
-  },
   "3273290": {
     "available": true,
     "title": "Neptunia Riders VS Dogoos"
@@ -13610,6 +13718,10 @@
   "327370": {
     "available": true,
     "title": "Brink of Consciousness: The Lonely Hearts Murders"
+  },
+  "3274390": {
+    "available": true,
+    "title": "Bambas!"
   },
   "3274580": {
     "available": true,
@@ -13703,6 +13815,10 @@
     "available": true,
     "title": "Class of Heroes 3 Remaster"
   },
+  "3302610": {
+    "available": true,
+    "title": "Hellgate Senigallia Remake"
+  },
   "3304110": {
     "available": true,
     "title": "868-BACK"
@@ -13795,10 +13911,6 @@
     "available": true,
     "title": "The Royal Writ"
   },
-  "3335310": {
-    "available": true,
-    "title": "Remothered: Red Nun's Legacy"
-  },
   "333640": {
     "available": true,
     "title": "Caves of Qud"
@@ -13806,6 +13918,10 @@
   "3336460": {
     "available": true,
     "title": "Snakeloop"
+  },
+  "3337150": {
+    "available": true,
+    "title": "Hop Step Sing! Summer Live 2023"
   },
   "3337380": {
     "available": true,
@@ -13838,6 +13954,10 @@
   "334100": {
     "available": true,
     "title": "Extreme Exorcism"
+  },
+  "3341190": {
+    "available": true,
+    "title": "Ultra Maze"
   },
   "334710": {
     "available": true,
@@ -13927,6 +14047,10 @@
     "available": true,
     "title": "Look Outside"
   },
+  "3374460": {
+    "available": true,
+    "title": "Causal Loop"
+  },
   "3374640": {
     "available": true,
     "title": "Crown Of Hispania"
@@ -13935,13 +14059,13 @@
     "available": true,
     "title": "Star Hammer: The Vanguard Prophecy"
   },
-  "338140": {
-    "available": true,
-    "title": "Venetica  Gold Edition"
-  },
   "338170": {
     "available": true,
     "title": "Ratz Instagib"
+  },
+  "3382820": {
+    "available": true,
+    "title": "Stealth Strike"
   },
   "3385370": {
     "available": true,
@@ -14014,10 +14138,6 @@
   "34030": {
     "available": true,
     "title": "Total War NAPOLEON  Definitive Edition"
-  },
-  "3404260": {
-    "available": true,
-    "title": "Dead as Disco"
   },
   "340490": {
     "available": true,
@@ -14107,9 +14227,9 @@
     "available": true,
     "title": "Slingbot Survivors"
   },
-  "3433110": {
+  "3435610": {
     "available": true,
-    "title": "Cinema Theater Tycoon"
+    "title": "Exark"
   },
   "343710": {
     "available": true,
@@ -14179,10 +14299,6 @@
     "available": true,
     "title": "Besiege"
   },
-  "3460540": {
-    "available": true,
-    "title": "Cardtographer"
-  },
   "346110": {
     "available": true,
     "title": "ARK: Survival Evolved"
@@ -14226,6 +14342,10 @@
   "3471800": {
     "available": true,
     "title": "Vanguard Galaxy"
+  },
+  "3473610": {
+    "available": true,
+    "title": "Bridge Constructor Studio"
   },
   "3474700": {
     "available": true,
@@ -14331,10 +14451,6 @@
     "available": true,
     "title": "DEMONS' NIGHT FEVER"
   },
-  "3504050": {
-    "available": true,
-    "title": "Hillthorn"
-  },
   "3504780": {
     "available": true,
     "title": "Wildgate"
@@ -14367,6 +14483,10 @@
     "available": true,
     "title": "Batman Arkham Asylum Game of the Year Edition"
   },
+  "3515480": {
+    "available": true,
+    "title": "Etrange Overlord"
+  },
   "3516620": {
     "available": true,
     "title": "MAGICAL BEAT"
@@ -14379,17 +14499,9 @@
     "available": true,
     "title": "Nullpoint Protocol"
   },
-  "352220": {
-    "available": true,
-    "title": "King of Dragon Pass"
-  },
   "3525970": {
     "available": true,
     "title": "Horripilant"
-  },
-  "352620": {
-    "available": true,
-    "title": "Porcunipine"
   },
   "352640": {
     "available": true,
@@ -14423,14 +14535,6 @@
     "available": true,
     "title": "Rad Rodgers: World One"
   },
-  "3536520": {
-    "available": true,
-    "title": "Warding Witches"
-  },
-  "3536950": {
-    "available": true,
-    "title": "Mini Worlds Dioramas"
-  },
   "3537690": {
     "available": true,
     "title": " STICKER/BALL"
@@ -14438,10 +14542,6 @@
   "353940": {
     "available": true,
     "title": "Aces of the Luftwaffe"
-  },
-  "3541000": {
-    "available": true,
-    "title": "Kingdom Loop"
   },
   "354160": {
     "available": true,
@@ -14499,6 +14599,10 @@
     "available": true,
     "title": "Fracture Point"
   },
+  "356030": {
+    "available": true,
+    "title": "The Survivor"
+  },
   "356040": {
     "available": true,
     "title": "Sheltered"
@@ -14522,6 +14626,10 @@
   "356910": {
     "available": true,
     "title": "Battle Fantasia Revised Edition"
+  },
+  "3569950": {
+    "available": true,
+    "title": "Everdream Village"
   },
   "35700": {
     "available": true,
@@ -14579,10 +14687,6 @@
     "available": true,
     "title": "Construction Crew"
   },
-  "3587770": {
-    "available": true,
-    "title": "F.R.A.X: BLACKOUT"
-  },
   "3590290": {
     "available": true,
     "title": "DIVE or DIE  Children of Rain"
@@ -14635,9 +14739,21 @@
     "available": true,
     "title": "TerraTech Legion"
   },
+  "3597530": {
+    "available": true,
+    "title": "Royal's Gambit"
+  },
   "3598130": {
     "available": true,
     "title": "Big Rigs: Over the Road Racing"
+  },
+  "360010": {
+    "available": true,
+    "title": "Remnants Of Isolation"
+  },
+  "3602030": {
+    "available": true,
+    "title": "Steel Artery: Train City Builder"
   },
   "360430": {
     "available": true,
@@ -14659,6 +14775,10 @@
     "available": true,
     "title": "Turmoil"
   },
+  "3613050": {
+    "available": true,
+    "title": "Gravebound"
+  },
   "3613910": {
     "available": true,
     "title": "Pipeline Crawl"
@@ -14678,6 +14798,10 @@
   "3616260": {
     "available": true,
     "title": "MAZEBOUND: Hunt, Gather, Run!"
+  },
+  "3618030": {
+    "available": true,
+    "title": "Flock Around"
   },
   "3624140": {
     "available": true,
@@ -14731,10 +14855,6 @@
     "available": true,
     "title": "Dead Age"
   },
-  "363960": {
-    "available": true,
-    "title": "Devils & Demons"
-  },
   "3639650": {
     "available": true,
     "title": "Kotama and Academy Citadel"
@@ -14746,6 +14866,10 @@
   "3640430": {
     "available": true,
     "title": "Worlds Upon The Wind"
+  },
+  "3641000": {
+    "available": true,
+    "title": "The Incident at Galley House"
   },
   "364250": {
     "available": true,
@@ -14787,10 +14911,6 @@
     "available": true,
     "title": "Battle Brothers"
   },
-  "3653750": {
-    "available": true,
-    "title": "Food Truck Chef  Full Course Edition"
-  },
   "365450": {
     "available": true,
     "title": "Hacknet"
@@ -14798,10 +14918,6 @@
   "3654570": {
     "available": true,
     "title": "Cube Mind"
-  },
-  "3654580": {
-    "available": true,
-    "title": "Toy Escape"
   },
   "3655040": {
     "available": true,
@@ -14818,10 +14934,6 @@
   "3656800": {
     "available": true,
     "title": "Train Sim World® 6"
-  },
-  "3657240": {
-    "available": true,
-    "title": "Good Luck"
   },
   "3659280": {
     "available": true,
@@ -14955,6 +15067,10 @@
     "available": true,
     "title": "Wake Explorer"
   },
+  "3691510": {
+    "available": true,
+    "title": "Bandit"
+  },
   "3693650": {
     "available": true,
     "title": "Thrifty Business"
@@ -14962,10 +15078,6 @@
   "369530": {
     "available": true,
     "title": "Void Destroyer 2"
-  },
-  "3697560": {
-    "available": true,
-    "title": "Pizza Deathlivery"
   },
   "3698230": {
     "available": true,
@@ -15015,10 +15127,6 @@
     "available": true,
     "title": "Kathy Rain"
   },
-  "3712080": {
-    "available": true,
-    "title": "Funnel Runners"
-  },
   "371660": {
     "available": true,
     "title": "Far Cry® Primal"
@@ -15047,10 +15155,6 @@
     "available": true,
     "title": "Divinity: Original Sin"
   },
-  "3737550": {
-    "available": true,
-    "title": "Spin Royale"
-  },
   "373930": {
     "available": true,
     "title": "Sudden Strike 4"
@@ -15059,6 +15163,10 @@
     "available": true,
     "title": "Lia: Hacking Destiny"
   },
+  "3743260": {
+    "available": true,
+    "title": "Virtue and a Sledgehammer"
+  },
   "3744430": {
     "available": true,
     "title": "Together: Moon Escape"
@@ -15066,6 +15174,10 @@
   "3748520": {
     "available": true,
     "title": "SPRAWL zero"
+  },
+  "3751260": {
+    "available": true,
+    "title": "The Blood of Dawnwalker"
   },
   "3751950": {
     "available": true,
@@ -15086,10 +15198,6 @@
   "375530": {
     "available": true,
     "title": "Football, Tactics & Glory"
-  },
-  "3756870": {
-    "available": true,
-    "title": "Project DeepWeb: Eternal Nightmare"
   },
   "3758950": {
     "available": true,
@@ -15123,10 +15231,6 @@
     "available": true,
     "title": "SpiritVale"
   },
-  "3768760": {
-    "available": true,
-    "title": "007 First Light"
-  },
   "377160": {
     "available": true,
     "title": "Fallout 4"
@@ -15134,6 +15238,10 @@
   "377190": {
     "available": true,
     "title": "Pale Echoes"
+  },
+  "3774620": {
+    "available": true,
+    "title": "Gachamon"
   },
   "377530": {
     "available": true,
@@ -15150,6 +15258,10 @@
   "377880": {
     "available": true,
     "title": "Eternal Destiny"
+  },
+  "3779810": {
+    "available": true,
+    "title": "Color Connect"
   },
   "3780950": {
     "available": true,
@@ -15223,9 +15335,9 @@
     "available": true,
     "title": "ReStory: Chill Electronics Repairs"
   },
-  "3813910": {
+  "3812660": {
     "available": true,
-    "title": "Koloboke: Sickness Simulator"
+    "title": "Cladun X3"
   },
   "3814680": {
     "available": true,
@@ -15243,14 +15355,6 @@
     "available": true,
     "title": "Megastore Simulator"
   },
-  "382130": {
-    "available": true,
-    "title": "Exile's End"
-  },
-  "3822580": {
-    "available": true,
-    "title": "Heart of Ice by Dave Morris"
-  },
   "3823370": {
     "available": true,
     "title": "Beyond Words"
@@ -15267,9 +15371,13 @@
     "available": true,
     "title": "Relic Hunters Zero: Remix"
   },
-  "3825740": {
+  "3825450": {
     "available": true,
-    "title": "2 Bows 1 Arrow"
+    "title": "Wumbrik"
+  },
+  "3826170": {
+    "available": true,
+    "title": "Storm Horse Simulator"
   },
   "3826370": {
     "available": true,
@@ -15302,6 +15410,10 @@
   "383870": {
     "available": true,
     "title": "Firewatch"
+  },
+  "3840230": {
+    "available": true,
+    "title": "Adorable Adventures"
   },
   "384200": {
     "available": true,
@@ -15339,13 +15451,13 @@
     "available": true,
     "title": "Stranded In Time"
   },
+  "385190": {
+    "available": true,
+    "title": "Celestial Tear: Demon's Revenge"
+  },
   "3855810": {
     "available": true,
     "title": "Deep"
-  },
-  "3859030": {
-    "available": true,
-    "title": "Gluon"
   },
   "3859180": {
     "available": true,
@@ -15395,10 +15507,6 @@
     "available": true,
     "title": "Hyperdimension Neptunia U: Action Unleashed"
   },
-  "3874450": {
-    "available": true,
-    "title": "Sunset Summit"
-  },
   "387990": {
     "available": true,
     "title": "Scrap Mechanic"
@@ -15431,9 +15539,9 @@
     "available": true,
     "title": "Dear me, I was..."
   },
-  "389670": {
+  "3896300": {
     "available": true,
-    "title": "Pacer"
+    "title": "Toll Booth Simulator"
   },
   "3898800": {
     "available": true,
@@ -15463,6 +15571,10 @@
     "available": true,
     "title": "Anarcute"
   },
+  "3907910": {
+    "available": true,
+    "title": "Cutout Village"
+  },
   "39110": {
     "available": true,
     "title": "SEASON OF MYSTERY: The Cherry Blossom Murders"
@@ -15474,6 +15586,10 @@
   "391220": {
     "available": true,
     "title": "Rise of the Tomb Raider™"
+  },
+  "3912430": {
+    "available": true,
+    "title": "Killer Island"
   },
   "3914860": {
     "available": true,
@@ -15510,10 +15626,6 @@
   "3919340": {
     "available": true,
     "title": "Eco Volunteer"
-  },
-  "3919360": {
-    "available": true,
-    "title": "Dig Island"
   },
   "3920": {
     "available": true,
@@ -15563,9 +15675,9 @@
     "available": true,
     "title": "Crazy Pixel Streaker"
   },
-  "3936530": {
+  "3936520": {
     "available": true,
-    "title": "Pro Cycling Manager 26"
+    "title": "Tour de France 2026"
   },
   "3936610": {
     "available": true,
@@ -15651,13 +15763,13 @@
     "available": true,
     "title": "Rage Quit"
   },
-  "3971730": {
-    "available": true,
-    "title": "Donutal"
-  },
   "397540": {
     "available": true,
     "title": "Borderlands 3"
+  },
+  "3976950": {
+    "available": true,
+    "title": "Ember Island"
   },
   "3977270": {
     "available": true,
@@ -15690,6 +15802,10 @@
   "398850": {
     "available": true,
     "title": "Epistory – Typing Chronicles"
+  },
+  "3989790": {
+    "available": true,
+    "title": "Cranked"
   },
   "399140": {
     "available": true,
@@ -15747,13 +15863,13 @@
     "available": true,
     "title": "Supreme Commander 2"
   },
+  "4010900": {
+    "available": true,
+    "title": "Retro Arcade Shop Simulator"
+  },
   "401680": {
     "available": true,
     "title": "POSTAL"
-  },
-  "4017520": {
-    "available": true,
-    "title": "Netoo"
   },
   "401760": {
     "available": true,
@@ -15775,9 +15891,9 @@
     "available": true,
     "title": "The Park®"
   },
-  "4022630": {
+  "402390": {
     "available": true,
-    "title": "Ephemeral Art: Shapeweaver"
+    "title": "Hyperdrive Massacre"
   },
   "4024440": {
     "available": true,
@@ -15811,10 +15927,6 @@
     "available": true,
     "title": "Tiempo"
   },
-  "4034670": {
-    "available": true,
-    "title": "Elgvis Big Antlers Hunt"
-  },
   "4034890": {
     "available": true,
     "title": "Dropt"
@@ -15822,6 +15934,14 @@
   "403640": {
     "available": true,
     "title": "Dishonored 2"
+  },
+  "4037120": {
+    "available": true,
+    "title": "Twiggle's Grove"
+  },
+  "4037650": {
+    "available": true,
+    "title": "Unknown Fluffy Object"
   },
   "4037830": {
     "available": true,
@@ -15903,10 +16023,6 @@
     "available": true,
     "title": "Disgaea PC"
   },
-  "4059000": {
-    "available": true,
-    "title": "Cozy Builder"
-  },
   "406160": {
     "available": true,
     "title": "Dust Fleet"
@@ -15914,6 +16030,10 @@
   "406350": {
     "available": true,
     "title": "KartKraft™"
+  },
+  "4065050": {
+    "available": true,
+    "title": "bygone snow"
   },
   "406860": {
     "available": true,
@@ -15923,21 +16043,17 @@
     "available": true,
     "title": "Super Battle Golf"
   },
-  "4070990": {
-    "available": true,
-    "title": "Archival Anemoia"
-  },
   "407130": {
     "available": true,
     "title": "Tank Mechanic Simulator"
   },
-  "4072280": {
-    "available": true,
-    "title": "Avatars"
-  },
   "407530": {
     "available": true,
     "title": "ARK: Survival Of The Fittest"
+  },
+  "4076060": {
+    "available": true,
+    "title": "8AM: The Office"
   },
   "407810": {
     "available": true,
@@ -15946,10 +16062,6 @@
   "4078430": {
     "available": true,
     "title": "STAR WARS: Galactic Racer™"
-  },
-  "4083200": {
-    "available": true,
-    "title": "Remi"
   },
   "408410": {
     "available": true,
@@ -15991,14 +16103,6 @@
     "available": true,
     "title": "Microlandia"
   },
-  "4094350": {
-    "available": true,
-    "title": "Online: 404"
-  },
-  "4094660": {
-    "available": true,
-    "title": "Rivage"
-  },
   "4094670": {
     "available": true,
     "title": "Rayman: 30th Anniversary Edition"
@@ -16006,10 +16110,6 @@
   "40950": {
     "available": true,
     "title": "Stronghold"
-  },
-  "4095490": {
-    "available": true,
-    "title": "What's the Password?"
   },
   "40960": {
     "available": true,
@@ -16059,9 +16159,9 @@
     "available": true,
     "title": "Forts"
   },
-  "4109030": {
+  "4110770": {
     "available": true,
-    "title": "Orius SOmbréa RPG"
+    "title": "Apple Crumble"
   },
   "4112640": {
     "available": true,
@@ -16075,6 +16175,10 @@
     "available": true,
     "title": "Melty Blood Actress Again Current Code"
   },
+  "411390": {
+    "available": true,
+    "title": "Getsuei Gakuen -kou-"
+  },
   "4113940": {
     "available": true,
     "title": "Sovereign Tower"
@@ -16087,13 +16191,13 @@
     "available": true,
     "title": "Railroad to Hell 3"
   },
-  "4115450": {
-    "available": true,
-    "title": "Phantom Blade Zero"
-  },
   "412020": {
     "available": true,
     "title": "Metro Exodus"
+  },
+  "4121260": {
+    "available": true,
+    "title": "Solid Void Art Nonograms"
   },
   "4122830": {
     "available": true,
@@ -16106,6 +16210,10 @@
   "4126040": {
     "available": true,
     "title": "Aniimo"
+  },
+  "4127300": {
+    "available": true,
+    "title": "Dragonlance Veil of the Last Sanctum"
   },
   "412830": {
     "available": true,
@@ -16143,9 +16251,17 @@
     "available": true,
     "title": "8AM: The Graveyard"
   },
+  "4138160": {
+    "available": true,
+    "title": "Kawaii Survivors"
+  },
   "4139340": {
     "available": true,
     "title": "Tri6: Infinite 2"
+  },
+  "4142020": {
+    "available": true,
+    "title": "Vision Quest: A New Ascent"
   },
   "414340": {
     "available": true,
@@ -16187,10 +16303,6 @@
     "available": true,
     "title": "Orange Season"
   },
-  "4160920": {
-    "available": true,
-    "title": "Cargo, Please!"
-  },
   "4162040": {
     "available": true,
     "title": "Zenless Zone Zero"
@@ -16230,10 +16342,6 @@
   "41740": {
     "available": true,
     "title": "Cargo! The Quest for Gravity"
-  },
-  "4174620": {
-    "available": true,
-    "title": "Market Moe"
   },
   "417480": {
     "available": true,
@@ -16291,6 +16399,10 @@
     "available": true,
     "title": "Half-Life 2: Episode Two"
   },
+  "4200960": {
+    "available": true,
+    "title": "Thief The Dark Project Remastered"
+  },
   "420530": {
     "available": true,
     "title": "OneShot"
@@ -16306,6 +16418,10 @@
   "42140": {
     "available": true,
     "title": "Hamilton's Great Adventure"
+  },
+  "4214610": {
+    "available": true,
+    "title": "100FRIENDS"
   },
   "4214820": {
     "available": true,
@@ -16327,9 +16443,17 @@
     "available": true,
     "title": "The Bradwell Conspiracy"
   },
+  "4218970": {
+    "available": true,
+    "title": "Autobahn Police Simulator 4"
+  },
   "4221310": {
     "available": true,
     "title": "Chrono CCG"
+  },
+  "4221950": {
+    "available": true,
+    "title": "THE KULKA"
   },
   "4222010": {
     "available": true,
@@ -16399,6 +16523,10 @@
     "available": true,
     "title": "Substrate: Emergence"
   },
+  "4249130": {
+    "available": true,
+    "title": "Dino Crisis"
+  },
   "4249140": {
     "available": true,
     "title": "Dino Crisis 2"
@@ -16447,10 +16575,6 @@
     "available": true,
     "title": "Fernbus Simulator"
   },
-  "4272370": {
-    "available": true,
-    "title": "Coal Duty"
-  },
   "427290": {
     "available": true,
     "title": "Vampyr"
@@ -16482,10 +16606,6 @@
   "427940": {
     "available": true,
     "title": "Industries of Titan"
-  },
-  "4279630": {
-    "available": true,
-    "title": "Friendly Steps"
   },
   "42810": {
     "available": true,
@@ -16535,13 +16655,13 @@
     "available": true,
     "title": "Victoria I Complete"
   },
-  "4300660": {
-    "available": true,
-    "title": "Fire Pit: Throw Things Into The Fire"
-  },
   "430290": {
     "available": true,
     "title": "Shmups Skill Test"
+  },
+  "430300": {
+    "available": true,
+    "title": "MINUS ZERO"
   },
   "4304900": {
     "available": true,
@@ -16571,6 +16691,10 @@
     "available": true,
     "title": "Ashes of Kardoria"
   },
+  "4316390": {
+    "available": true,
+    "title": "Safehaven"
+  },
   "4317690": {
     "available": true,
     "title": "Crimson Moon"
@@ -16590,10 +16714,6 @@
   "433100": {
     "available": true,
     "title": "The Town of Light"
-  },
-  "4332550": {
-    "available": true,
-    "title": "Heretic's Rapture"
   },
   "4332850": {
     "available": true,
@@ -16615,17 +16735,9 @@
     "available": true,
     "title": "DARQ Complete Edition"
   },
-  "4336450": {
-    "available": true,
-    "title": "Help Is On The Way"
-  },
   "433920": {
     "available": true,
     "title": "Aveyond 4: Shadow of the Mist"
-  },
-  "4339280": {
-    "available": true,
-    "title": "ShipShaper Falconeer Chronicles"
   },
   "434650": {
     "available": true,
@@ -16646,6 +16758,14 @@
   "435150": {
     "available": true,
     "title": "Divinity: Original Sin 2"
+  },
+  "4353060": {
+    "available": true,
+    "title": "BOOMER"
+  },
+  "435380": {
+    "available": true,
+    "title": "The Wake"
   },
   "435530": {
     "available": true,
@@ -16699,9 +16819,9 @@
     "available": true,
     "title": "GUILTY GEAR 2 -OVERTURE-"
   },
-  "437440": {
+  "4370210": {
     "available": true,
-    "title": "Lord of Rigel"
+    "title": "Split Brain Samsara"
   },
   "4375220": {
     "available": true,
@@ -16718,10 +16838,6 @@
   "437920": {
     "available": true,
     "title": "Tricky Towers"
-  },
-  "4379590": {
-    "available": true,
-    "title": "Trivia Tycoon"
   },
   "4380490": {
     "available": true,
@@ -16747,6 +16863,14 @@
     "available": true,
     "title": "Friday the 13th"
   },
+  "4389010": {
+    "available": true,
+    "title": "Caribbean Frontier"
+  },
+  "4395980": {
+    "available": true,
+    "title": "Hat Together"
+  },
   "439800": {
     "available": true,
     "title": "Clouds & Sheep 2"
@@ -16762,6 +16886,10 @@
   "440900": {
     "available": true,
     "title": "Conan Exiles"
+  },
+  "4411720": {
+    "available": true,
+    "title": "Pro Basketball Manager 2027"
   },
   "441280": {
     "available": true,
@@ -16795,10 +16923,6 @@
     "available": true,
     "title": "This Is the Police"
   },
-  "4439670": {
-    "available": true,
-    "title": "GOBBLE"
-  },
   "444090": {
     "available": true,
     "title": "Paladins®"
@@ -16806,6 +16930,10 @@
   "444200": {
     "available": true,
     "title": "World of Tanks Blitz"
+  },
+  "444330": {
+    "available": true,
+    "title": "Battleships at Dawn!"
   },
   "444640": {
     "available": true,
@@ -16831,9 +16959,9 @@
     "available": true,
     "title": "Avorion"
   },
-  "4452620": {
+  "4452300": {
     "available": true,
-    "title": "Thieves and Gold"
+    "title": "The Ghost Of Solaris"
   },
   "445310": {
     "available": true,
@@ -16903,17 +17031,21 @@
     "available": true,
     "title": "The Tower Must Fall"
   },
+  "4483990": {
+    "available": true,
+    "title": "Megaris"
+  },
   "448510": {
     "available": true,
     "title": "Overcooked"
   },
+  "4487540": {
+    "available": true,
+    "title": "Wood'N'Destroy"
+  },
   "4488930": {
     "available": true,
     "title": "Smoke & Lottery Simulator"
-  },
-  "4493130": {
-    "available": true,
-    "title": "Ski-E-O! Ski Resort Tycoon"
   },
   "449510": {
     "available": true,
@@ -16931,14 +17063,6 @@
     "available": true,
     "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl"
   },
-  "4500270": {
-    "available": true,
-    "title": "Global Protocol: New World Order"
-  },
-  "4508340": {
-    "available": true,
-    "title": "NTE: Neverness to Everness"
-  },
   "4509300": {
     "available": true,
     "title": "Prinny Party: Going Overboard!"
@@ -16946,6 +17070,10 @@
   "451020": {
     "available": true,
     "title": "Battle Chasers: Nightwar"
+  },
+  "451100": {
+    "available": true,
+    "title": "Cubikolor"
   },
   "451570": {
     "available": true,
@@ -16979,9 +17107,17 @@
     "available": true,
     "title": "UNDER NIGHT IN-BIRTH Exe:Late"
   },
+  "4527100": {
+    "available": true,
+    "title": "Fire Field"
+  },
   "4529510": {
     "available": true,
     "title": "CielChan: Anime Desktop AI Companion"
+  },
+  "4530690": {
+    "available": true,
+    "title": "DEPLETED"
   },
   "453090": {
     "available": true,
@@ -17011,9 +17147,13 @@
     "available": true,
     "title": "Days of War"
   },
-  "4558690": {
+  "4553370": {
     "available": true,
-    "title": "SkyChart: Airline Executive"
+    "title": "SOMBRAS: negative frames"
+  },
+  "4558950": {
+    "available": true,
+    "title": "Virus X"
   },
   "4560660": {
     "available": true,
@@ -17075,10 +17215,6 @@
     "available": true,
     "title": "Masquerada: Songs and Shadows"
   },
-  "4594370": {
-    "available": true,
-    "title": "Guys with Magnets"
-  },
   "4596260": {
     "available": true,
     "title": "DREADHOLM"
@@ -17130,6 +17266,10 @@
   "463170": {
     "available": true,
     "title": "Jagged Alliance: Rage!"
+  },
+  "4633100": {
+    "available": true,
+    "title": "The Hidden Room"
   },
   "463530": {
     "available": true,
@@ -17195,9 +17335,9 @@
     "available": true,
     "title": "Airport Mania: First Flight"
   },
-  "4684510": {
+  "4680510": {
     "available": true,
-    "title": "ARB: Alien Races Battle"
+    "title": "Forest of Numbers"
   },
   "4685380": {
     "available": true,
@@ -17211,13 +17351,13 @@
     "available": true,
     "title": "Speed Brawl"
   },
+  "4688240": {
+    "available": true,
+    "title": "SHULERO  Dice Roguelike"
+  },
   "468920": {
     "available": true,
     "title": "Ultimate Fishing Simulator®"
-  },
-  "4692770": {
-    "available": true,
-    "title": "Extinction Cycle"
   },
   "469600": {
     "available": true,
@@ -17254,6 +17394,10 @@
   "4731070": {
     "available": true,
     "title": "Kron Wars"
+  },
+  "4732690": {
+    "available": true,
+    "title": "Arknights: Endfield"
   },
   "4733610": {
     "available": true,
@@ -17295,6 +17439,10 @@
     "available": true,
     "title": "Human Fall Flat"
   },
+  "4771830": {
+    "available": true,
+    "title": "Angel Investor Simulator™"
+  },
   "4775070": {
     "available": true,
     "title": "Eternal Onslaught"
@@ -17307,13 +17455,13 @@
     "available": true,
     "title": "Zero Escape: The Nonary Games"
   },
-  "4777670": {
-    "available": true,
-    "title": "Pliant"
-  },
   "477870": {
     "available": true,
     "title": "Yomawari: Night Alone"
+  },
+  "4791980": {
+    "available": true,
+    "title": "SCREAM NOTE"
   },
   "4792610": {
     "available": true,
@@ -17330,10 +17478,6 @@
   "480490": {
     "available": true,
     "title": "Prey"
-  },
-  "4806180": {
-    "available": true,
-    "title": "Imperium"
   },
   "481110": {
     "available": true,
@@ -17371,6 +17515,10 @@
     "available": true,
     "title": "Caribbean Side Quests"
   },
+  "4832360": {
+    "available": true,
+    "title": "American High School Basketball Dynasty"
+  },
   "483330": {
     "available": true,
     "title": "X3: Farnham's Legacy"
@@ -17378,10 +17526,6 @@
   "4834760": {
     "available": true,
     "title": "Pool of Radiance: Ruins of Myth Drannor"
-  },
-  "4834840": {
-    "available": true,
-    "title": "Ecstatica"
   },
   "4834850": {
     "available": true,
@@ -17398,10 +17542,6 @@
   "485030": {
     "available": true,
     "title": "PLANET ALPHA"
-  },
-  "4852840": {
-    "available": true,
-    "title": "Boltz"
   },
   "485640": {
     "available": true,
@@ -17639,10 +17779,6 @@
     "available": true,
     "title": "Scawy Game"
   },
-  "4995030": {
-    "available": true,
-    "title": "Folded Fables: Tidy Up The Dragon Hoard"
-  },
   "499520": {
     "available": true,
     "title": "The Turing Test"
@@ -17674,10 +17810,6 @@
   "501300": {
     "available": true,
     "title": "What Remains of Edith Finch"
-  },
-  "5018780": {
-    "available": true,
-    "title": "Artifact Extract"
   },
   "5023550": {
     "available": true,
@@ -17735,9 +17867,9 @@
     "available": true,
     "title": "Cloudgazer: A Game About Watching Clouds"
   },
-  "5054650": {
+  "5057770": {
     "available": true,
-    "title": "Neon Breaker: Endless Arcade"
+    "title": "StoneEra"
   },
   "5059850": {
     "available": true,
@@ -17759,10 +17891,6 @@
     "available": true,
     "title": "Here Comes the Horde"
   },
-  "506710": {
-    "available": true,
-    "title": "The Colony: New Haven Chronicles"
-  },
   "506900": {
     "available": true,
     "title": "Downward Enhanced Edition"
@@ -17783,6 +17911,10 @@
     "available": true,
     "title": "Lost in Harmony"
   },
+  "509920": {
+    "available": true,
+    "title": "Doc Apocalypse"
+  },
   "5103820": {
     "available": true,
     "title": "Veibyn's GunGame"
@@ -17799,13 +17931,17 @@
     "available": true,
     "title": "SUMOO"
   },
-  "5116850": {
+  "5114030": {
     "available": true,
-    "title": "Pray Your God!"
+    "title": "Retro TV Tycoon"
   },
   "511740": {
     "available": true,
     "title": "Gal*Gun: Double Peace"
+  },
+  "511790": {
+    "available": true,
+    "title": "Retro Football Boss"
   },
   "512790": {
     "available": true,
@@ -17826,6 +17962,10 @@
   "513710": {
     "available": true,
     "title": "SCUM"
+  },
+  "5138000": {
+    "available": true,
+    "title": "Better Chaos"
   },
   "514460": {
     "available": true,
@@ -17866,10 +18006,6 @@
   "5167700": {
     "available": true,
     "title": "This Game Socks"
-  },
-  "5172870": {
-    "available": true,
-    "title": "Bomb Them Ores"
   },
   "517330": {
     "available": true,
@@ -17927,9 +18063,9 @@
     "available": true,
     "title": "GroundInFlames"
   },
-  "521560": {
+  "5213660": {
     "available": true,
-    "title": "The Mystery Of Woolley Mountain"
+    "title": "Gundrobe: an Incremental Gun Builder"
   },
   "521620": {
     "available": true,
@@ -17947,6 +18083,10 @@
     "available": true,
     "title": "Oh My Godheads"
   },
+  "522880": {
+    "available": true,
+    "title": "PSYCHO-PASS: Mandatory Happiness"
+  },
   "5228920": {
     "available": true,
     "title": "Brick by Brick: Tidy Up the Small Town!"
@@ -17954,6 +18094,10 @@
   "523070": {
     "available": true,
     "title": "Black Forest"
+  },
+  "5230770": {
+    "available": true,
+    "title": "Mr Chicken's Totally Ethical Farm!"
   },
   "523210": {
     "available": true,
@@ -17966,6 +18110,10 @@
   "523770": {
     "available": true,
     "title": "Of Bird and Cage"
+  },
+  "5237940": {
+    "available": true,
+    "title": "Serious Bara"
   },
   "524010": {
     "available": true,
@@ -17999,6 +18147,10 @@
     "available": true,
     "title": "Birthdays the Beginning"
   },
+  "5258340": {
+    "available": true,
+    "title": "One Million Coins"
+  },
   "525920": {
     "available": true,
     "title": "Pro Cycling Manager 2017"
@@ -18031,6 +18183,10 @@
     "available": true,
     "title": "Warhammer 40,000: Inquisitor – Martyr"
   },
+  "5275590": {
+    "available": true,
+    "title": "Dirt Town"
+  },
   "5283340": {
     "available": true,
     "title": "Plague Inc: The Board Game"
@@ -18046,6 +18202,10 @@
   "528740": {
     "available": true,
     "title": "Operation: New Earth"
+  },
+  "528950": {
+    "available": true,
+    "title": "Nekuia"
   },
   "529340": {
     "available": true,
@@ -18074,6 +18234,10 @@
   "532210": {
     "available": true,
     "title": "Life is Strange 2"
+  },
+  "532690": {
+    "available": true,
+    "title": "Neo ATLAS 1469"
   },
   "532750": {
     "available": true,
@@ -18110,10 +18274,6 @@
   "536560": {
     "available": true,
     "title": "CHAOS CODE -NEW SIGN OF CATASTROPHE-"
-  },
-  "5367590": {
-    "available": true,
-    "title": "Townworks"
   },
   "537340": {
     "available": true,
@@ -18159,10 +18319,6 @@
     "available": true,
     "title": "Tetraminos"
   },
-  "539290": {
-    "available": true,
-    "title": "Brick Breaker"
-  },
   "539300": {
     "available": true,
     "title": "Solitaire"
@@ -18195,9 +18351,9 @@
     "available": true,
     "title": "Forgotton Anne"
   },
-  "543110": {
+  "5421740": {
     "available": true,
-    "title": "Head It!: VR Soccer Heading Game"
+    "title": "The Endless Pit"
   },
   "543260": {
     "available": true,
@@ -18258,10 +18414,6 @@
   "548430": {
     "available": true,
     "title": "Deep Rock Galactic"
-  },
-  "5484410": {
-    "available": true,
-    "title": "Rocket Scrapyard"
   },
   "548570": {
     "available": true,
@@ -18330,10 +18482,6 @@
   "553310": {
     "available": true,
     "title": "Lethal League Blaze"
-  },
-  "5533800": {
-    "available": true,
-    "title": "FreeLances: Blood for Profit"
   },
   "553420": {
     "available": true,
@@ -18422,6 +18570,10 @@
   "564700": {
     "available": true,
     "title": "Scar of the Doll"
+  },
+  "564920": {
+    "available": true,
+    "title": "Smoots Tennis Survival Zombie"
   },
   "566440": {
     "available": true,
@@ -18547,6 +18699,10 @@
     "available": true,
     "title": "Quantic Pinball"
   },
+  "57740": {
+    "available": true,
+    "title": "Jagged Alliance – Back in Action"
+  },
   "578650": {
     "available": true,
     "title": "The Outer Worlds"
@@ -18671,6 +18827,10 @@
     "available": true,
     "title": "s&box"
   },
+  "591460": {
+    "available": true,
+    "title": "Parkasaurus"
+  },
   "591630": {
     "available": true,
     "title": "Candleman: The Complete Journey"
@@ -18714,6 +18874,14 @@
   "596000": {
     "available": true,
     "title": "The Shattering"
+  },
+  "596080": {
+    "available": true,
+    "title": "Embers of Mirrim"
+  },
+  "597180": {
+    "available": true,
+    "title": "Old World"
   },
   "597760": {
     "available": true,
@@ -18766,6 +18934,10 @@
   "601840": {
     "available": true,
     "title": "Griftlands"
+  },
+  "602120": {
+    "available": true,
+    "title": "Molemen Must Die!"
   },
   "602320": {
     "available": true,
@@ -19107,6 +19279,10 @@
     "available": true,
     "title": "Men of War: Assault Squad"
   },
+  "640090": {
+    "available": true,
+    "title": "Zarya-1: Mystery on the Moon"
+  },
   "640340": {
     "available": true,
     "title": "Serious Sam: Tormental"
@@ -19166,6 +19342,10 @@
   "645630": {
     "available": true,
     "title": "Car Mechanic Simulator 2018"
+  },
+  "646530": {
+    "available": true,
+    "title": "Hop Step Sing kissxkissxkiss HQ Edition"
   },
   "646570": {
     "available": true,
@@ -19583,10 +19763,6 @@
     "available": true,
     "title": "Ash of Gods: Redemption"
   },
-  "692030": {
-    "available": true,
-    "title": "Tennis World Tour"
-  },
   "692100": {
     "available": true,
     "title": "Infliction"
@@ -19715,6 +19891,10 @@
     "available": true,
     "title": "Thief Simulator"
   },
+  "704880": {
+    "available": true,
+    "title": "Trident's Wake"
+  },
   "705450": {
     "available": true,
     "title": "Wunderdoktor"
@@ -19734,6 +19914,10 @@
   "70650": {
     "available": true,
     "title": "Worms Blast"
+  },
+  "70660": {
+    "available": true,
+    "title": "Worms Pinball"
   },
   "707010": {
     "available": true,
@@ -20035,10 +20219,6 @@
     "available": true,
     "title": "Monster Prom"
   },
-  "743910": {
-    "available": true,
-    "title": "Omoide Ni Kawaru Kimi Memories Off"
-  },
   "744040": {
     "available": true,
     "title": "Street Heat"
@@ -20295,10 +20475,6 @@
     "available": true,
     "title": "Airhead"
   },
-  "771870": {
-    "available": true,
-    "title": "Bullet Runner"
-  },
   "772480": {
     "available": true,
     "title": "Super Inefficient Golf"
@@ -20391,10 +20567,6 @@
     "available": true,
     "title": "OF MICE AND SAND -REVISED-"
   },
-  "785850": {
-    "available": true,
-    "title": "Valthirian Arc: Hero School Story"
-  },
   "785890": {
     "available": true,
     "title": "Hexologic"
@@ -20443,6 +20615,10 @@
     "available": true,
     "title": "World of Warplanes"
   },
+  "790800": {
+    "available": true,
+    "title": "Ascent Spirit"
+  },
   "790850": {
     "available": true,
     "title": "Undead Horde"
@@ -20454,10 +20630,6 @@
   "792710": {
     "available": true,
     "title": "Levelhead Platformer Maker"
-  },
-  "794180": {
-    "available": true,
-    "title": "PRO FISHING SIMULATOR"
   },
   "794240": {
     "available": true,
@@ -20502,6 +20674,10 @@
   "797550": {
     "available": true,
     "title": "Ultimate Panic Flight"
+  },
+  "798330": {
+    "available": true,
+    "title": "Bacterium"
   },
   "798420": {
     "available": true,
@@ -20602,6 +20778,10 @@
   "810340": {
     "available": true,
     "title": "World of Islands"
+  },
+  "810590": {
+    "available": true,
+    "title": "Area 86"
   },
   "810640": {
     "available": true,
@@ -20803,13 +20983,13 @@
     "available": true,
     "title": "STAY COOL, KOBAYASHI-SAN!: A RIVER CITY RANSOM STORY"
   },
+  "836600": {
+    "available": true,
+    "title": "Alternate Jake Hunter: DAEDALUS The Awakening of Golden Jazz"
+  },
   "837470": {
     "available": true,
     "title": "Untitled Goose Game"
-  },
-  "838010": {
-    "available": true,
-    "title": "Double Cross"
   },
   "838110": {
     "available": true,
@@ -20835,10 +21015,6 @@
     "available": true,
     "title": "Endless World Idle RPG"
   },
-  "840380": {
-    "available": true,
-    "title": "Quible Sphere"
-  },
   "840390": {
     "available": true,
     "title": "Spacebase Startopia"
@@ -20850,6 +21026,10 @@
   "841190": {
     "available": true,
     "title": "Honey, I Joined a Cult"
+  },
+  "841600": {
+    "available": true,
+    "title": "Aura of Worlds"
   },
   "842180": {
     "available": true,
@@ -20998,6 +21178,10 @@
   "858710": {
     "available": true,
     "title": "Gravity Circuit"
+  },
+  "858740": {
+    "available": true,
+    "title": "Waves of Death"
   },
   "858810": {
     "available": true,
@@ -21219,10 +21403,6 @@
     "available": true,
     "title": "Hell Pie"
   },
-  "889970": {
-    "available": true,
-    "title": "My Farm"
-  },
   "890520": {
     "available": true,
     "title": "Rocket Science"
@@ -21230,6 +21410,10 @@
   "890720": {
     "available": true,
     "title": "In Other Waters"
+  },
+  "890890": {
+    "available": true,
+    "title": "Green With Energy"
   },
   "891020": {
     "available": true,
@@ -21250,6 +21434,10 @@
   "893070": {
     "available": true,
     "title": "The End: Inari's Quest"
+  },
+  "893470": {
+    "available": true,
+    "title": "Salary Man Escape"
   },
   "893720": {
     "available": true,
@@ -21367,6 +21555,10 @@
     "available": true,
     "title": "Assassin’s Creed III"
   },
+  "911680": {
+    "available": true,
+    "title": "REZ PLZ"
+  },
   "91200": {
     "available": true,
     "title": "Anomaly: Warzone Earth"
@@ -21398,6 +21590,10 @@
   "915810": {
     "available": true,
     "title": "Midnight Ghost Hunt"
+  },
+  "916350": {
+    "available": true,
+    "title": "Saturnalia"
   },
   "916440": {
     "available": true,
@@ -21511,9 +21707,9 @@
     "available": true,
     "title": "Age of Empires III Definitive Edition"
   },
-  "933160": {
+  "933300": {
     "available": true,
-    "title": "Space Cows"
+    "title": "Wuxia Master"
   },
   "933820": {
     "available": true,
@@ -21611,6 +21807,10 @@
     "available": true,
     "title": "The Last Friend"
   },
+  "944830": {
+    "available": true,
+    "title": "Swap Swap"
+  },
   "944920": {
     "available": true,
     "title": "Nanotale  Typing Chronicles"
@@ -21699,10 +21899,6 @@
     "available": true,
     "title": "Tourist Bus Simulator"
   },
-  "953750": {
-    "available": true,
-    "title": "The Masked Mage"
-  },
   "953760": {
     "available": true,
     "title": "Gravity Spin"
@@ -21730,6 +21926,10 @@
   "958530": {
     "available": true,
     "title": "Fury of Dracula: Digital Edition"
+  },
+  "958650": {
+    "available": true,
+    "title": "Strange Encounter"
   },
   "958670": {
     "available": true,
@@ -21782,10 +21982,6 @@
   "964570": {
     "available": true,
     "title": "DCL"
-  },
-  "964750": {
-    "available": true,
-    "title": "Nelson and the Magic Cauldron"
   },
   "965300": {
     "available": true,
@@ -21959,10 +22155,6 @@
     "available": true,
     "title": "The Ascent"
   },
-  "979790": {
-    "available": true,
-    "title": "Change  A Little Story"
-  },
   "981750": {
     "available": true,
     "title": "CRYSTAR"
@@ -21986,6 +22178,10 @@
   "983970": {
     "available": true,
     "title": "Haven"
+  },
+  "984170": {
+    "available": true,
+    "title": "Seven Chambers"
   },
   "984780": {
     "available": true,
