@@ -239,6 +239,10 @@
     "available": true,
     "title": "Hollow Knight: Silksong"
   },
+  "1030430": {
+    "available": true,
+    "title": "ARCADE"
+  },
   "1031120": {
     "available": true,
     "title": "Bakery Simulator"
@@ -574,10 +578,6 @@
   "1065670": {
     "available": true,
     "title": "4004-022"
-  },
-  "1066030": {
-    "available": true,
-    "title": "Heroland"
   },
   "1066780": {
     "available": true,
@@ -942,10 +942,6 @@
   "1102190": {
     "available": true,
     "title": "Monster Train"
-  },
-  "1103100": {
-    "available": true,
-    "title": "1000 days to escape"
   },
   "1103730": {
     "available": true,
@@ -1607,6 +1603,10 @@
     "available": true,
     "title": "Airport Contraband"
   },
+  "1168880": {
+    "available": true,
+    "title": "MOLEK-SYNTEZ"
+  },
   "1169040": {
     "available": true,
     "title": "Necesse"
@@ -1686,6 +1686,10 @@
   "1176710": {
     "available": true,
     "title": "Space Crew"
+  },
+  "1176780": {
+    "available": true,
+    "title": "Nuclear Arms Race"
   },
   "1177980": {
     "available": true,
@@ -1970,10 +1974,6 @@
   "1209650": {
     "available": true,
     "title": "The Island Story"
-  },
-  "1209970": {
-    "available": true,
-    "title": "Blind Descent"
   },
   "1210150": {
     "available": true,
@@ -2462,6 +2462,10 @@
   "1272320": {
     "available": true,
     "title": "Diplomacy is Not an Option"
+  },
+  "1272450": {
+    "available": true,
+    "title": "Mahjong Deluxe"
   },
   "1272840": {
     "available": true,
@@ -3103,6 +3107,10 @@
     "available": true,
     "title": "RuneScape ®"
   },
+  "1345350": {
+    "available": true,
+    "title": "Simply Puzzles: Junctions"
+  },
   "1345760": {
     "available": true,
     "title": "Matchpoint  Tennis Championships"
@@ -3227,10 +3235,6 @@
     "available": true,
     "title": "Warhammer 40,000: Darktide"
   },
-  "1361270": {
-    "available": true,
-    "title": "Flying Slime"
-  },
   "1361510": {
     "available": true,
     "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge"
@@ -3354,10 +3358,6 @@
   "1372530": {
     "available": true,
     "title": "Fly Corp"
-  },
-  "1373020": {
-    "available": true,
-    "title": "Foxs Holiday"
   },
   "1373960": {
     "available": true,
@@ -5675,6 +5675,10 @@
     "available": true,
     "title": "Loco Motive"
   },
+  "1710180": {
+    "available": true,
+    "title": "Skye: The Misty Isle"
+  },
   "1710580": {
     "available": true,
     "title": "MotoGP22"
@@ -7183,10 +7187,6 @@
     "available": true,
     "title": "The 9th Charnel"
   },
-  "2006120": {
-    "available": true,
-    "title": "GameZero"
-  },
   "200710": {
     "available": true,
     "title": "Torchlight II"
@@ -7662,10 +7662,6 @@
   "2086140": {
     "available": true,
     "title": "RICE  Repetitive Indie Combat Experience"
-  },
-  "2086280": {
-    "available": true,
-    "title": "Deus Novum"
   },
   "208650": {
     "available": true,
@@ -10991,10 +10987,6 @@
     "available": true,
     "title": "LYNE"
   },
-  "2660260": {
-    "available": true,
-    "title": "Castaway Hand"
-  },
   "266110": {
     "available": true,
     "title": "Tower of Guns"
@@ -12479,6 +12471,10 @@
     "available": true,
     "title": "Space Colony"
   },
+  "2980170": {
+    "available": true,
+    "title": "Vortica"
+  },
   "298110": {
     "available": true,
     "title": "Far Cry® 4"
@@ -13154,10 +13150,6 @@
   "3161270": {
     "available": true,
     "title": "Tlatoani: Aztec Cities"
-  },
-  "3161310": {
-    "available": true,
-    "title": "Hela: of Mice & Magic"
   },
   "3164500": {
     "available": true,
@@ -16019,10 +16011,6 @@
     "available": true,
     "title": "Threshold of Judgment"
   },
-  "4114820": {
-    "available": true,
-    "title": "Railroad to Hell 3"
-  },
   "412020": {
     "available": true,
     "title": "Metro Exodus"
@@ -16210,10 +16198,6 @@
   "420": {
     "available": true,
     "title": "Half-Life 2: Episode Two"
-  },
-  "4200960": {
-    "available": true,
-    "title": "Thief The Dark Project Remastered"
   },
   "420530": {
     "available": true,
@@ -16594,10 +16578,6 @@
   "436180": {
     "available": true,
     "title": "Spacelords"
-  },
-  "4362880": {
-    "available": true,
-    "title": "TOP STEED"
   },
   "436290": {
     "available": true,
@@ -17042,6 +17022,10 @@
   "463530": {
     "available": true,
     "title": "Empires of the Undergrowth"
+  },
+  "463730": {
+    "available": true,
+    "title": "Bioframe Outpost"
   },
   "464340": {
     "available": true,
@@ -18110,10 +18094,6 @@
   "538680": {
     "available": true,
     "title": "The Legend of Heroes: Trails of Cold Steel"
-  },
-  "539270": {
-    "available": true,
-    "title": "Mahjong"
   },
   "539280": {
     "available": true,
@@ -19586,10 +19566,6 @@
   "695100": {
     "available": true,
     "title": "Smoke and Sacrifice"
-  },
-  "695320": {
-    "available": true,
-    "title": "Jobous the alien R"
   },
   "695330": {
     "available": true,
@@ -21691,10 +21667,6 @@
     "available": true,
     "title": "Bloons TD 6"
   },
-  "960240": {
-    "available": true,
-    "title": "Stunt Kite Party"
-  },
   "960420": {
     "available": true,
     "title": "Hello Neighbor: Hide and Seek"
@@ -21762,10 +21734,6 @@
   "967050": {
     "available": true,
     "title": "Pacify"
-  },
-  "967240": {
-    "available": true,
-    "title": "MONKEY KING: HERO IS BACK"
   },
   "967460": {
     "available": true,
