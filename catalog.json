@@ -2463,10 +2463,6 @@
     "available": true,
     "title": "Diplomacy is Not an Option"
   },
-  "1272450": {
-    "available": true,
-    "title": "Mahjong Deluxe"
-  },
   "1272840": {
     "available": true,
     "title": "Dordogne"
@@ -3925,7 +3921,7 @@
   },
   "1462860": {
     "available": true,
-    "title": "Dots"
+    "title": "Dots!"
   },
   "1463730": {
     "available": true,
@@ -18094,6 +18090,10 @@
   "538680": {
     "available": true,
     "title": "The Legend of Heroes: Trails of Cold Steel"
+  },
+  "539270": {
+    "available": true,
+    "title": "Mahjong"
   },
   "539280": {
     "available": true,
